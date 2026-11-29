@@ -13,7 +13,9 @@ import {
   Gamepad2,
   Users,
   Monitor,
-  Apple
+  Apple,
+  Newspaper,
+  ExternalLink
 } from "lucide-react"
 
 import Header from "@/components/Header"
@@ -27,6 +29,21 @@ import "./globals.css"
 
 const APP_STORE_URL =
   "https://apps.apple.com/fr/app/zoove-services-pour-animaux/id1637919730"
+
+const pressArticles = [
+  {
+    name: "La Provence",
+    logo: "/images/press/la-provence.jpg",
+  title: "Un Marseillais développe son application : \"Le Doctolib des animaux\"",
+    url: "https://www.laprovence.com/article/economie/1099533379097114/un-marseillais-developpe-son-application-le-doctolib-des-animaux"
+  },
+  {
+    name: "Big Media",
+    logo: "/images/press/big-media.jpg",
+    title: "Quartiers et entrepreneuriat : regards croisés en Provence-Alpes-Côte d’Azur ",
+    url: "https://bigmedia.bpifrance.fr/nos-actualites/quartiers-et-entrepreneuriat-regards-croises-en-provence-alpes-cote-dazur"
+  }
+]
 
 const advantages = [
   {
@@ -189,6 +206,79 @@ export default function Home() {
               </span>
 
             </div>
+          
+          {/* ILS PARLENT DE NOUS */}
+
+          <section className="home-press-section">
+
+            <div className="home-press-intro">
+
+              <div className="home-press-icon">
+                <Newspaper size={32} strokeWidth={2} />
+              </div>
+
+              <div className="home-press-copy">
+
+                <h2>
+                  {t("Ils parlent de")}{" "}
+                  <span>{t("nous")}</span>
+                </h2>
+
+                <p>
+                  {t(
+                    "Découvrez les articles et reportages qui mettent en lumière Zoove."
+                  )}
+                </p>
+
+              </div>
+
+            </div>
+
+            <div className="home-press-articles">
+
+              {pressArticles.map((article) => (
+
+                <a
+                  key={article.name}
+                  href={article.url || undefined}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="home-press-card"
+                >
+
+                  <div className="home-press-logo">
+
+                    <Image
+                      src={article.logo}
+                      alt={article.name}
+                      width={220}
+                      height={50}
+                      className="home-press-logo-image"
+                    />
+
+                  </div>
+
+                  <div className="home-press-card-content">
+
+                    <h3>
+                      « {article.title} »
+                    </h3>
+
+                    <ExternalLink
+                      size={19}
+                      strokeWidth={2}
+                      className="home-press-link-icon"
+                    />
+
+                  </div>
+
+                </a>
+
+              ))}
+
+            </div>
+
+          </section>
 
             {/* AVANTAGES DE ZOOVE */}
 

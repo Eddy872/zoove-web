@@ -1409,6 +1409,9 @@ export const translations = {
       "Nom de votre animal":"Nom de votre animal",
       "Renseignez le nom de votre animal sans point-virgule.":"Renseignez le nom de votre animal sans point-virgule.",
       "La réservation en invité n'est pas disponible pour les pet sitters.":"La réservation en invité n'est pas disponible pour les pet sitters.",
+      "Ils parlent de": "Ils parlent de",
+      "nous": "nous",
+      "Découvrez les articles et reportages qui mettent en lumière Zoove.": "Découvrez les articles et reportages qui mettent en lumière Zoove.",
   },
 
   en: {
@@ -2827,6 +2830,9 @@ export const translations = {
       "Nom de votre animal":"Your pet's name",
       "Renseignez le nom de votre animal sans point-virgule.":"Enter your pet's name without a semicolon.",
       "La réservation en invité n'est pas disponible pour les pet sitters.":"Guest booking is not available for pet sitters.",
+      "Ils parlent de": "They talk about",
+      "nous": "us",
+      "Découvrez les articles et reportages qui mettent en lumière Zoove.": "Discover the articles and news reports featuring Zoove.",
     },
 
   es: {
@@ -4244,6 +4250,9 @@ export const translations = {
       "Nom de votre animal":"Nombre de tu mascota",
       "Renseignez le nom de votre animal sans point-virgule.":"Introduce el nombre de tu mascota sin punto y coma.",
       "La réservation en invité n'est pas disponible pour les pet sitters.":"Las reservas como invitado no están disponibles para los cuidadores de mascotas.",
+      "Ils parlent de": "Hablan de",
+      "nous": "nosotros",
+      "Découvrez les articles et reportages qui mettent en lumière Zoove.": "Descubre los artículos y reportajes que destacan a Zoove.",
     },
 
   it: {
@@ -5661,6 +5670,9 @@ export const translations = {
       "Nom de votre animal":"Nome del tuo animale",
       "Renseignez le nom de votre animal sans point-virgule.":"Inserisci il nome del tuo animale senza punto e virgola.",
       "La réservation en invité n'est pas disponible pour les pet sitters.":"La prenotazione come ospite non è disponibile per i pet sitter.",
+      "Ils parlent de": "Parlano di",
+      "nous": "noi",
+      "Découvrez les articles et reportages qui mettent en lumière Zoove.": "Scopri gli articoli e i servizi giornalistici che mettono in risalto Zoove.",
     },
 
   pt: {
@@ -7078,6 +7090,9 @@ export const translations = {
       "Nom de votre animal":"Nome do seu animal",
       "Renseignez le nom de votre animal sans point-virgule.":"Introduza o nome do seu animal sem ponto e vírgula.",
       "La réservation en invité n'est pas disponible pour les pet sitters.":"As reservas como convidado não estão disponíveis para pet sitters.",
+      "Ils parlent de": "Falam de",
+      "nous": "nós",
+      "Découvrez les articles et reportages qui mettent en lumière Zoove.": "Descubra os artigos e reportagens que destacam a Zoove.",
     },
 
   de: {
@@ -8495,6 +8510,9 @@ export const translations = {
       "Nom de votre animal":"Name Ihres Haustiers",
       "Renseignez le nom de votre animal sans point-virgule.":"Geben Sie den Namen Ihres Haustiers ohne Semikolon ein.",
       "La réservation en invité n'est pas disponible pour les pet sitters.":"Gastbuchungen sind für Tiersitter nicht verfügbar.",
+      "Ils parlent de": "Sie berichten über",
+      "nous": "uns",
+      "Découvrez les articles et reportages qui mettent en lumière Zoove.": "Entdecken Sie die Artikel und Reportagen, die Zoove ins Rampenlicht rücken.",
     },
 
   ar: {
@@ -9912,6 +9930,9 @@ export const translations = {
       "Nom de votre animal":"اسم حيوانك الأليف",
       "Renseignez le nom de votre animal sans point-virgule.":"أدخل اسم حيوانك الأليف دون استخدام الفاصلة المنقوطة.",
       "La réservation en invité n'est pas disponible pour les pet sitters.":"الحجز كضيف غير متاح لخدمات رعاية الحيوانات الأليفة.",
+      "Ils parlent de": "يتحدثون",
+      "nous": "عنا",
+      "Découvrez les articles et reportages qui mettent en lumière Zoove.": "اكتشف المقالات والتقارير الإعلامية التي تسلط الضوء على Zoove.",
     }
 }
 
