@@ -6,18 +6,26 @@ import Footer from "@/components/Footer"
 import AboutContent from "./AboutContent"
 
 export const metadata: Metadata = {
-  title: "Qui sommes-nous ? | Zoove, services pour animaux",
+  title: "Notre histoire, notre mission et nos valeurs",
+
   description:
-    "Découvrez Zoove, notre mission, nos valeurs et notre histoire. Une plateforme qui rapproche les propriétaires d'animaux et les professionnels du monde animal.",
+    "Découvrez Zoove, une application créée à Marseille pour rapprocher les propriétaires d'animaux et les professionnels animaliers, et renforcer les liens entre humains et animaux.",
+
   alternates: {
     canonical: "/qui-sommes-nous",
   },
+
   openGraph: {
     title: "Notre histoire et notre mission | Zoove",
+
     description:
-      "Zoove facilite le quotidien des propriétaires d'animaux et des professionnels qui prennent soin d'eux.",
+      "Découvrez comment Zoove contribue à renforcer les liens entre les animaux, leurs propriétaires et les professionnels qui prennent soin d'eux.",
+
     type: "website",
     url: "/qui-sommes-nous",
+    siteName: "Zoove",
+    locale: "fr_FR",
+
     images: [
       {
         url: "/images/chien-chat-zoove.png",
@@ -35,7 +43,7 @@ export default function AboutPage() {
       <Header />
       <HomeNavbar />
       <AboutContent />
-          <Footer />
+      <Footer />
     </main>
   )
 }

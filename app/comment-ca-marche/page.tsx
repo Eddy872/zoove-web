@@ -6,18 +6,25 @@ import Footer from "@/components/Footer"
 import HowItWorksContent from "./HowItWorksContent"
 
 export const metadata: Metadata = {
-  title: "Comment fonctionne Zoove ? | Réservation de services animaliers",
+  title: "Comment réserver des services pour animaux ?",
+
   description:
-    "Découvrez comment utiliser Zoove pour rechercher des professionnels animaliers, demander un rendez-vous et gérer vos services pour animaux. Une solution pour les propriétaires et les professionnels.",
+    "Découvrez comment trouver un toiletteur, un vétérinaire, un pet sitter ou un éducateur canin et réserver un rendez-vous avec Zoove.",
+
   alternates: {
     canonical: "/comment-ca-marche",
   },
+
   openGraph: {
-    title: "Comment ça marche ? | Zoove",
+    title: "Comment fonctionne Zoove ?",
+
     description:
-      "Découvrez comment Zoove facilite les rendez-vous et les services pour animaux, pour les propriétaires comme pour les professionnels.",
+      "Trouvez des professionnels animaliers, réservez vos rendez-vous et découvrez les fonctionnalités de Zoove pour les propriétaires et les professionnels.",
+
     type: "website",
     url: "/comment-ca-marche",
+    siteName: "Zoove",
+    locale: "fr_FR",
   },
 }
 
@@ -27,7 +34,7 @@ export default function HowItWorksPage() {
       <Header />
       <HomeNavbar />
       <HowItWorksContent />
-          <Footer />
+      <Footer />
     </main>
   )
 }

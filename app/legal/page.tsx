@@ -19,7 +19,7 @@ const LEGAL = {
   legalStatus: "Entrepreneur individuel (micro-entrepreneur)",
   siren: "905 056 339",
   email: "n.eddy@zoove.fr",
-  website: "https://zoove.app",
+  website: "https://zoove.fr",
   director: "Eddy Nemer",
   frontendHost: "Vercel",
   backendHost: "Heroku",
@@ -234,12 +234,6 @@ export default function LegalPage() {
                 {t(
                   "Pour en savoir plus sur les technologies utilisées et les choix disponibles, consultez la page consacrée à la gestion des cookies."
                 )}
-              </p>
-
-              <p>
-                <Link href="/cookies">
-                  {t("Consulter la gestion des cookies")}
-                </Link>
               </p>
             </section>
 

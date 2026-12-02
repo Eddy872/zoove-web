@@ -11,8 +11,19 @@ export default function HomeNavbar() {
 
   const tabs = [
     { label: "Accueil", href: "/" },
-    { label: "Comment ça marche ?", href: "/comment-ca-marche" },
-    { label: "Qui sommes-nous ?", href: "/qui-sommes-nous" },
+    {
+      label: "Rechercher un professionnel",
+      href: "/professionals"
+    },
+    {
+      label: "Comment ça marche ?",
+      href: "/comment-ca-marche"
+    },
+    {
+      label: "Qui sommes-nous ?",
+      href: "/qui-sommes-nous"
+    },
+    { label: "Zoove Pro", href: "/zoove-pro" },
     { label: "Contact", href: "/contact" },
   ]
 
@@ -34,4 +45,3 @@ export default function HomeNavbar() {
     </nav>
   )
 }
-

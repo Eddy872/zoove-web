@@ -199,3 +199,12 @@
 .bookButton:active {
     transform: translateY(0);
 }
+
+.professionalNameLink {
+  color: inherit;
+  text-decoration: none;
+}
+
+.professionalNameLink:hover {
+  text-decoration: underline;
+}

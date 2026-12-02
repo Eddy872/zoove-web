@@ -427,17 +427,6 @@ export default function ProfessionalTabs({ pro }: Props) {
 
                     {pro.feedbacks.map((feedback: any, index: number) => (
                       <div key={index} className="commentCard">
-                        <div className="commentHeader">
-                          <img
-                            src="/images/demo2.jpg"
-                            alt="Client"
-                            className="commentPhoto"
-                          />
-
-                          <strong className="commentName">
-                            Sarah Martin
-                          </strong>
-                        </div>
 
                         <p className="commentText">{feedback.comment}</p>
 
